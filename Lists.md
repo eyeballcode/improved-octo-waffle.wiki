@@ -4,9 +4,9 @@ This is the documentation for the `List` class
 
 Lists can be created like this:
 
-    List()
+    List() # []
 
-This gives you a blank list (`[]`)
+This gives you a blank list
 
 You could pass in arguments, and they get added in in the order you put:
 
@@ -40,9 +40,9 @@ Use [standard slice notation](http://stackoverflow.com/a/509295/3278662) or just
     array.get_item(0) # 1
     array.get_item(9) # 10
     array.get_item('5') # 6
-    array.get_items(':') # [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-    array.get_items('1:5') # [2, 3, 4, 5]
-    array.get_items('::-1') # [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+    array.get_item(':') # [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    array.get_item('1:5') # [2, 3, 4, 5]
+    array.get_item('::-1') # [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
 
 #Swapping Items
 
