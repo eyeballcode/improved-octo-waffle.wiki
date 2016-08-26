@@ -113,4 +113,5 @@ Here's an example of summing an array
     List(1, 2, 3, 4).reduce(lambda accumulated, element: accumulated + element) # 10 (1 + 2 + 3 + 4)
 
 Or, joining strings:
+
     List('Hello', 'world', 'everyone').reduce(lambda accumulated, element: accumulated + (' ' if accumulated != '' else '') + element, '') # 'Hello world everyone'
